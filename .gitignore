@@ -1,0 +1,9 @@
+/.gradle
+/build
+/.vscode
+/.idea
+/run
+/bin
+/.tooling
+/.editorconfig
+.DS_Store

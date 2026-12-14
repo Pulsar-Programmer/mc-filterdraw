@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "filterdraw",
+  "version": "${version}",
+  "name": "Filter Draw",
+  "description": "Quick-move listed items from chests using server-specific profiles.",
+  "authors": [
+    "Nosam08"
+  ],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "mixins": [
+    "filterdraw.mixins.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "net.nosam08.filterdraw.FilterDrawClient"
+    ],
+    "walksylib": [
+      "net.nosam08.filterdraw.config.FilterDrawWalksyApi"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=1.21.11 <1.21.12",
+    "java": ">=21",
+    "fabric-api": ">=${fabric_version}",
+    "walksylib": ">=${walksylib_version}"
+  },
+  "suggests": {
+    "modmenu": ">=${mod_menu}"
+  }
+}
